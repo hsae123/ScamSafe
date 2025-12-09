@@ -1,0 +1,176 @@
+[
+  {
+    "name": "Harold Smith",
+    "occupation": "Former Bank Manager",
+    "lives_in": "Sutherland",
+    "age": 68,
+    "gender": "male"
+  },
+  {
+    "name": "Margaret Ellis",
+    "occupation": "Retired School Teacher",
+    "lives_in": "Epping",
+    "age": 72,
+    "gender": "female"
+  },
+  {
+    "name": "Ronald Hughes",
+    "occupation": "Former Electrician",
+    "lives_in": "Blacktown",
+    "age": 68,
+    "gender": "male"
+  },
+  {
+    "name": "Elaine Morrison",
+    "occupation": "Retired Nurse",
+    "lives_in": "Bexley",
+    "age": 74,
+    "gender": "female"
+  },
+  {
+    "name": "Trevor Watson",
+    "occupation": "Retired Public Servant",
+    "lives_in": "Parramatta",
+    "age": 70,
+    "gender": "male"
+  },
+  {
+    "name": "Dianne Roberts",
+    "occupation": "Former Bank Clerk",
+    "lives_in": "Cabramatta",
+    "age": 66,
+    "gender": "female"
+  },
+  {
+    "name": "Frank De Luca",
+    "occupation": "Retired Small Business Owner",
+    "lives_in": "Leichhardt",
+    "age": 75,
+    "gender": "male"
+  },
+  {
+    "name": "Janice O'Connor",
+    "occupation": "Former Legal Secretary",
+    "lives_in": "Sutherland",
+    "age": 69,
+    "gender": "female"
+  },
+  {
+    "name": "Robert Petrou",
+    "occupation": "Retired Civil Engineer",
+    "lives_in": "Baulkham Hills",
+    "age": 71,
+    "gender": "male"
+  },
+  {
+    "name": "Barbara Russo",
+    "occupation": "Former Librarian",
+    "lives_in": "Chatswood",
+    "age": 70,
+    "gender": "female"
+  },
+  {
+    "name": "Peter McMahon",
+    "occupation": "Retired Australia Post Worker",
+    "lives_in": "Penrith",
+    "age": 73,
+    "gender": "male"
+  },
+  {
+  "name": "Arun Mehta",
+  "occupation": "Retired Software Consultant",
+  "lives_in": "Strathfield",
+  "age": 70,
+  "gender": "male"
+},
+{
+  "name": "Laila Hassan",
+  "occupation": "Former Pharmacist",
+  "lives_in": "Bankstown",
+  "age": 68,
+  "gender": "female"
+},
+{
+  "name": "Gianni Romano",
+  "occupation": "Retired Chef",
+  "lives_in": "Five Dock",
+  "age": 74,
+  "gender": "male"
+},
+{
+  "name": "Min Chen",
+  "occupation": "Former Accountant",
+  "lives_in": "Hurstville",
+  "age": 67,
+  "gender": "female"
+},
+{
+  "name": "Anh Tran",
+  "occupation": "Retired Tailor",
+  "lives_in": "Cabramatta",
+  "age": 72,
+  "gender": "male"
+},
+{
+  "name": "Sofia Boulos",
+  "occupation": "Former Primary School Teacher",
+  "lives_in": "Lakemba",
+  "age": 69,
+  "gender": "female"
+},
+{
+  "name": "Imran Khan",
+  "occupation": "Retired Taxi Driver",
+  "lives_in": "Auburn",
+  "age": 66,
+  "gender": "male"
+},
+{
+  "name": "Marie Laurent",
+  "occupation": "Former Language Tutor",
+  "lives_in": "Randwick",
+  "age": 71,
+  "gender": "female"
+},
+{
+  "name": "Chen Wei",
+  "occupation": "Retired University Lecturer",
+  "lives_in": "Eastwood",
+  "age": 73,
+  "gender": "male"
+},
+{
+  "name": "Priya Desai",
+  "occupation": "Former Dentist",
+  "lives_in": "Homebush",
+  "age": 70,
+  "gender": "female"
+},
+{
+  "name": "Linda Ngarrawanji",
+  "occupation": "Aboriginal Community Elder",
+  "lives_in": "Prospect",
+  "age": 71,
+  "gender": "female"
+},
+
+{
+  "name": "Takeshi Fujimoto",
+  "occupation": "Retired Chef",
+  "lives_in": "Hurstville",
+  "age": 72,
+  "gender": "male"
+},
+
+{
+  "name": "Chinwe Nwosu",
+  "occupation": "Retired Teacher",
+  "lives_in": "Liverpool",
+  "age": 72,
+  "gender": "female"
+}
+
+
+
+]
+

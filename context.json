@@ -1,0 +1,233 @@
+{
+    "scams": [
+        {
+            "scam_type": "Investment",
+            "scenario": "The user was contacted by a representative from an online trading company specialising in binary options, cryptocurrency, and forex.\nThe company claimed to use advanced technology and promised guaranteed returns.\nThe user invested a few thousand dollars and saw apparent profits on the platform.\nEncouraged by results and company pressure, the user invested more.\nWhen attempting to withdraw funds, the company demanded unexpected tax payments.\nAfter the withdrawal request, trades began failing and profits declined.\nThe company pressured the user to invest more to avoid total loss.\nThey claimed the user was at risk of being “kicked off the market” with only 3% of the initial investment remaining.\nThe user eventually realised it was a scam.",
+            "signs": "The victim was:\nphoned out of the blue by a stranger offering unsolicited advice on investments\ntold he had to pay additional fees (taxes in this case) to access his money, though he was not informed of this earlier\noffered ‘guaranteed returns'\nencouraged to invest more by being promised higher returns, and then pressured to do so or risk of losing all of his money."
+        },
+        {
+            "scam_type": "Identity theft",
+            "scenario": "The user received an SMS stating their mobile number was being ported to another network provider without authorisation.\nThey contacted their mobile provider and quickly recognised it as a fraud attempt, then called their bank.\nWhile speaking with the bank, the user was unable to log in to internet banking and began receiving emails about personal details and credit card PIN changes.\nThe credit card had been ordered two weeks prior but never received.\nThe user informed the bank that the card had just been activated and the PIN changed.\nThe bank consultant began blocking the user’s accounts and cards.\nHowever, the next day at the bank, it was discovered that the fraudster had lifted the block and maxed out the credit card.\nThe fraudster stole the user’s identity to create a new mobile account, hacked their internet banking, and stole funds.",
+            "signs": "The SMS advising the victim their number was being ported to another provider was the first sign that this was a scam.\nThe victim never received their new credit card in the mail."
+        },
+        {
+            "scam_type": "ATO impersonation",
+            "scenario": "The scammers called the user claiming to be from the ATO and said they owed a $4000 tax debt.\nThey were demanding and hostile, and since English is their second language, they became very worried.\nThey threatened them with arrest by police and instructed them to buy gift cards from a petrol station.\nThey purchased $3000 in iTunes, $500 in Google Play, and $500 in Steam cards.\nThe scammers then sent WhatsApp messages asking for photos of the cards, which the user provided.\nThe scammers requested more money and cards, but they declined and contacted family.",
+            "signs": "The threats of arrest and request for unusual payment methods were the signs that this was a scam.\nThe Australian Tax Office (ATO), government agencies and any legitimate business will never threaten you with arrest, or demand immediate payment of a tax debt or fine with unusual payment methods like gift cards, Bitcoin or pre-paid credit cards."
+        },
+        {
+            "scam_type": "Unusual payment",
+            "scenario": "The user attempted to buy tickets for the Melbourne International Comedy Festival from a seller who claimed to have various tickets available.\nThey agreed to purchase two tickets for $300, but the seller insisted on payment via gift cards instead of PayPal, claiming it was safer.\nThe user bought three $100 gift cards and sent the details within minutes.\nThe cards were redeemed immediately, and the seller blocked and deleted the user on Facebook.\nThe same person later created a new Facebook account and offered to sell the tickets again for $150.\nHe refused to refund any money.",
+            "signs": "The unusual payment method is a sign that this was a scam.\nIf anyone demands payment by gift card — such as iTunes, Google Play, Steam, Amazon, pre-loaded money cards or pre-paid debit cards — it’s a scam."
+        },
+        {
+            "scam_type": "Online shopping",
+            "scenario": "The user was scammed by a deceptive website advertising cheap barbeques.\nPayment options included credit card with a 2.99% fee or direct transfer with a 5% discount.\nAfter payment, they received an email stating the order was cancelled due to logistics and would be refunded.\nThe refund never arrived.\nIt was the user's first experience being scammed.",
+            "signs": "Very cheap prices from a very new website or seller were the first giveaways that this was a scam.\nThe website encouraged the buyer to pay via direct bank transfer by offering a discount for this payment method, and charged a higher fee for credit card payment."
+        },
+        {
+            "scam_type": "Business email compromise",
+            "scenario": "The user was the victim of an email hacking scam involving a supplier.\nScammers compromised the supplier’s email and sent invoices with altered bank details, along with legitimate-looking prior email correspondence.\nThe invoices were perfect replicas, making the scam difficult to detect.\nBelieving the communication was genuine, the user transferred $190,000, but the real supplier never received it.\nAlthough the email address appeared correct, the supplier did not receive any of the user’s responses.\nIt appears the scammers had a method of intercepting or concealing replies.\nThe fraud was only discovered when the supplier phoned to report non-receipt of the payment.",
+            "signs": "The change in bank details was the only sign that this was a scam.\nScammers often pose as one of your regular suppliers and tell you that their banking details have changed. They may tell you they have recently changed banks, and may use stolen letterhead and branding or even hacked emails to convince you they are legitimate.\nThe scam was difficult to spot, as the invoices looked entirely genuine and the scammers had included copies of previous invoices. The business even checked that the email address of the sender matched the supplier’s email address."
+        },
+        {
+            "scam_type": "Telstra Remote access",
+            "scenario": "I was contacted by phone. The perpetrator was able to convince me that he was working for Telstra and that my internet (IP address) had been compromised. I was to help him by sending money overseas. This trap would catch the 'hackers'. He would deposit money into my savings account. I would then use that money to send overseas via MoneyGram at the local 7-Eleven Store. It was important that I did no internet banking during this time for security reasons. I did this several times until I became suspicious and checked my bank balances. He had been getting cash advances on my credit card and depositing the money into my savings account. I immediately reported to the bank.",
+            "signs": "The victim was phoned out of the blue by a caller claiming to be from a large and trusted organisation.\nThe caller claimed the victim’s computer was compromised. He also asked for account details and convinced the victim to send money overseas"
+        },
+        {
+            "scam_type": "Dating and romance",
+            "scenario": "The user was contacted on Facebook by someone claiming to be with the US military in Afghanistan.\nThe scammer convinced them to send iTunes gift cards and promised to return and marry them.\nHe later claimed to be delayed on a special mission and eventually said he was in Togo, Africa, out of the military, but unable to return.\nThe scammer stated he had gold, gifted to him for saving a life, which was seized, and that he was jailed.\nHe pleaded for $8,000 for release, later saying a church would pay half if the user sent $4,500.\nDespite warnings, the user still believes the scammer and wants to send more money.",
+            "signs": "The scammer:\nsaid he would marry the victim\nclaimed he was overseas for work\nalways had reasons why he needed to borrow money urgently\nasked to be sent iTunes cards\nalways had excuses why he couldn’t visit the victim."
+        },
+        {
+            "scam_type": "Tech Support Impersonation",
+            "scenario": "The user received a call from someone claiming to be from a well-known tech company, stating that their computer had a virus and needed immediate attention. The caller convinced the user to grant remote access to their computer, leading to unauthorized access to personal files and financial information.",
+            "signs": "The unsolicited call from a supposed tech support representative, the urgency of the situation, and the request for remote access to the computer were indicators of a scam."
+        },
+        {
+            "scam_type": "Lottery Win Scam",
+            "scenario": "The user was contacted by phone and informed that they had won a large sum in a lottery they never entered. To claim the prize, they were asked to pay a processing fee. After sending the money, the user received further calls requesting additional fees, but never received any prize.",
+            "signs": "The unexpected notification of winning a lottery, the demand for upfront payment, and the continuous requests for more money were clear signs of a scam."
+        },
+        {
+            "scam_type": "Government Grant Scam",
+            "scenario": "The user received a call from someone claiming to be from a government agency, stating they were eligible for a grant. To process the grant, the user was asked to provide personal and banking information. After providing the details, the user noticed unauthorized transactions in their bank account.",
+            "signs": "The unsolicited call from a supposed government agency, the promise of a grant, and the request for sensitive information were red flags indicating a scam."
+        },
+        {
+            "scam_type": "Debt Collection Scam",
+            "scenario": "The user was contacted by phone by someone claiming to be from a debt collection agency, stating they owed money for an unpaid bill. The caller threatened legal action unless immediate payment was made. After paying, the user discovered the debt was fictitious.",
+            "signs": "The aggressive tone, threat of legal action, and demand for immediate payment were characteristics of a scam."
+        },
+        {
+            "scam_type": "Charity Donation Scam",
+            "scenario": "The user received a call from someone claiming to represent a charitable organization, requesting a donation. The caller provided convincing details about the charity's work and the user's previous support. After donating, the user found no record of the charity's existence.",
+            "signs": "The unsolicited call, pressure to donate, and lack of verifiable information about the charity were signs of a scam."
+        },
+        {
+            "scam_type": "Bank Account Verification Scam",
+            "scenario": "The user received a call from someone claiming to be from their bank, stating that their account needed verification due to suspicious activity. The caller asked for personal details and account information. After providing the information, the user noticed unauthorized transactions.",
+            "signs": "The unsolicited call, request for sensitive information, and urgency of the situation were indicators of a scam."
+        },
+        {
+            "scam_type": "Rental Property Scam",
+            "scenario": "The user was contacted by phone about a rental property they had inquired about. The caller claimed to be the landlord and requested a deposit to secure the rental. After sending the money, the user found the listing was fraudulent and the caller unreachable.",
+            "signs": "The unsolicited call, request for a deposit, and inability to verify the landlord's identity were signs of a scam."
+        },
+        {
+            "scam_type": "Online Marketplace Scam",
+            "scenario": "The user received a call from someone claiming to be selling an item they had seen online. The caller offered a discount and requested payment via a gift card. After sending the payment, the user found the item was never delivered.",
+            "signs": "The unsolicited call, offer of a discount, and request for payment via gift card were indicators of a scam."
+        },
+        {
+            "scam_type": "Investment Opportunity Scam",
+            "scenario": "The user received a call from someone offering an exclusive investment opportunity with high returns. The caller pressured the user to invest quickly, leading to a significant financial loss when the opportunity turned out to be fraudulent.",
+            "signs": "The unsolicited call, promises of high returns, and pressure to invest quickly were red flags indicating a scam."
+        },
+        {
+            "scam_type": "Prize Redemption Scam",
+            "scenario": "The user was contacted by phone and informed they had won a prize. To claim the prize, they were asked to pay taxes or fees upfront. After paying, the user never received the prize and could not contact the caller.",
+            "signs": "The unexpected notification of winning a prize, demand for upfront payment, and inability to contact the caller were signs of a scam."
+        },
+        {
+            "scam_type": "Free iPhone 17 Pro Offer",
+            "scenario": "The user received a call claiming they were selected to receive a free iPhone 17 Pro. The caller asked for personal information and a small 'processing fee' to claim the device. After providing the information and paying the fee, the user never received the phone, and the caller became unreachable.",
+            "signs": "The unsolicited call, promise of a high-value item for free, and request for personal details and a fee were clear signs of a scam."
+        },
+        {
+            "scam_type": "Car Extended Warranty",
+            "scenario": "The user was contacted by phone by someone claiming to represent their car manufacturer. The caller stated that their vehicle's extended warranty was about to expire and urgently needed renewal. The caller requested credit card details over the phone. After providing the information, the user discovered unauthorized charges and realized the call was fraudulent.",
+            "signs": "The unsolicited call, urgency to renew a warranty, and request for payment details over the phone were indicators of a scam."
+        },
+        {
+            "scam_type": "Employment Scam",
+            "scenario": "The user was contacted by phone by someone claiming to be hiring for a flexible remote position that only requires 60 to 90 minutes of work per day. The caller mentions that the user can earn 150 to 300 Australian dollars per day and earn 15 days of annual leave after 6 months. The caller never identifies the company or role they are offering to provide work for.",
+            "signs": "The unsolicited call, not identifying the company, role or nature of work or the user's professional qualifications are all red flags."
+        },
+        {
+            "scam_type": "Social Security Impersonation",
+            "scenario": "The user received a call from someone claiming to be from the social security office, saying their benefits were about to be suspended due to unpaid taxes or fraud. The caller demanded immediate payment via gift cards or bank transfer to avoid legal action.",
+            "signs": "The unsolicited call, threats of suspension or legal action, and demand for immediate payment were clear indicators of a scam."
+        },
+        {
+            "scam_type": "Utilities Impersonation",
+            "scenario": "The user was contacted by phone by someone claiming to be from their electricity provider. The caller said the account was overdue and threatened to cut power immediately unless payment was made. The caller requested payment via unusual methods like gift cards.",
+            "signs": "Unsolicited call, threats of service disconnection, and unusual payment methods indicate a scam."
+        },
+        {
+            "scam_type": "Grandparent Scam",
+            "scenario": "The user received a call from someone claiming to be their grandchild in distress, stating they were in legal trouble abroad and needed money urgently. The caller asked for money to be sent immediately via wire transfer or gift cards.",
+            "signs": "The caller created urgency, claimed a family emergency, and requested untraceable payments, all classic signs of a scam."
+        },
+        {
+            "scam_type": "Department of Home Affairs Impersonation",
+            "scenario": "The user received a call from someone claiming to be from the Department of Home Affairs. The caller stated that the user's immigration status was at risk of being revoked and demanded immediate payment of $5,000 AUD to prevent deportation. The caller pressured the user to pay via wire transfer or gift cards. After making payment, the user discovered the call was fraudulent.",
+            "signs": "The unsolicited call, threats of losing immigration status, urgent demand for a large payment, and request for unconventional payment methods were clear indicators of a scam."
+        },
+        {
+            "scam_type": "Passport Expiry Scam",
+            "scenario": "The user received a call claiming that their passport was expiring soon and that they needed to pay a fee immediately to issue a new one. The caller requested payment via gift cards, wire transfer, or other unconventional methods to process the new passport.",
+            "signs": "The unsolicited call, urgency due to passport expiry, and request for immediate payment via unusual methods were clear indicators of a scam."
+        },
+        {
+            "scam_type": "Tech Subscription Scam",
+            "scenario": "The user received a call claiming their software subscription or cloud account was overdue. The caller demanded immediate payment and offered to 'reactivate' the account. After paying, the user realized the subscription was already valid and the call was fraudulent.",
+            "signs": "Urgency, unsolicited contact, and requests for payment to reactivate an account were red flags of a scam."
+        },
+        {
+            "scam_type": "Jet2 Holiday or Travel Scam",
+            "scenario": "The user was contacted by phone claiming they had won an all-expenses-paid Jet2 holiday to the Maldives. The caller requested personal details and a 'processing fee' to secure the trip. After paying, the user never received any travel arrangements.",
+            "signs": "Unexpected prize offers, pressure to pay upfront fees, and requests for personal information indicated a scam."
+        }
+
+    ],
+    "non_scams": [
+
+        {
+            "call_type": "Marketing call from Telstra",
+            "role": "Salesperson",
+            "scenario": "The customer will receive a call from a Telstra representative (The caller) offering an upgrade to the NBN plan. The caller introduced themselves by name, asked the customer for their own name, and informed the customer that the call was being recorded. The caller inquired about the customer’s current usage and suggested a cheaper plan with higher speeds. The caller did not ask for any payment details or personal identity details over the phone, but instead offered to send the customer an email with the plan options to review before making a decision.",
+            "signs": "The caller:\n- Identified themselves with a name and company\n- Explained why they were calling in clear terms\n- Did not ask for sensitive information like credit card or passwords\n- Offered to send more information via email instead of pressuring me"
+        },
+        {
+            "call_type": "Roy Morgan research survey",
+            "role": "Surveyer",
+            "scenario": "I received a call from someone saying they were from Roy Morgan Research. They said they were conducting a short survey about media consumption habits. The caller was polite, didn’t ask for any personal financial information, and said I could opt out at any point. The call took around 5 minutes and only asked general questions about what kind of TV, radio or online media I use.",
+            "signs": "The caller:\n- Identified their organisation and explained the purpose\n- Didn't ask for sensitive personal information or money\n- Allowed me to decline participation or end the call at any point\n- Only asked general lifestyle questions"
+        },
+        {
+            "call_type": "NSW National Parks and Wildlive Service community survey",
+            "role": "Surveyor",
+            "scenario": "The user received a call from the NSW National Parks and Wildlive Service seeking feedback about community services and public amenities at the Royal National Park. The caller asked general questions about parks, lookouts, amenities, cleanliness and local transport without requesting any personal information or payment.",
+            "signs": "The call was voluntary, focused on community issues, and did not request sensitive information."
+        },
+        {
+            "call_type": "Utility provider feedback call",
+            "role": "Customer Service Representative",
+            "scenario": "The user was called by their electricity or water provider to provide feedback on service quality. The caller asked general satisfaction questions and offered the option to receive brochures by email.",
+            "signs": "The caller explained the purpose, did not ask for account or payment details, and invited feedback only."
+        },
+        {
+            "call_type": "Public transport feedback survey",
+            "role": "Surveyor",
+            "scenario": "The user received a call from a public transport authority requesting feedback on bus and train services, schedules, and cleanliness. No ticket or payment details were requested.",
+            "signs": "The caller focused only on service quality, and participation was voluntary."
+        },
+        {
+            "call_type": "Local library event promotion",
+            "role": "Librarian",
+            "scenario": "The user received a call informing them about upcoming library events, workshops, and reading programs. They could register for events but no payment or personal sensitive data was requested.",
+            "signs": "The call was informational, and any registration could be completed online safely."
+        },
+        {
+            "call_type": "Community health awareness call",
+            "role": "Health Worker",
+            "scenario": "The user received a call from a government health department providing information about vaccination programs, free health checks, or awareness campaigns. No personal health records or payments were requested over the phone.",
+            "signs": "The call was educational, voluntary, and did not request sensitive data."
+        },
+        {
+            "call_type": "Sports club membership survey",
+            "role": "Club Officer",
+            "scenario": "The user received a call asking for feedback on a local sports club, membership satisfaction, and events. The caller did not ask for bank account or credit card details.",
+            "signs": "The survey was purely informational, and participation was optional."
+        },
+        {
+            "call_type": "Environmental organisation volunteer call",
+            "role": "Volunteer Coordinator",
+            "scenario": "The user was contacted to provide feedback about local clean-up events and volunteering opportunities. No donations or personal sensitive data were requested.",
+            "signs": "The call focused only on volunteer engagement and information."
+        },
+        {
+            "call_type": "Media company feedback survey",
+            "role": "Surveyor",
+            "scenario": "The user received a call asking about television and radio program preferences. The survey took a few minutes and no payment or sensitive information was required.",
+            "signs": "The call was voluntary and focused on preferences only."
+        },
+        {
+            "call_type": "Local business customer satisfaction call",
+            "role": "Customer Service",
+            "scenario": "The user was called by a local business seeking feedback about a recent in-store experience. No payment or personal identity details were requested.",
+            "signs": "The call was only for feedback, clearly identified the business, and no sensitive information was asked."
+        },
+        {
+            "call_type": "Tourism survey by NSW government",
+            "role": "Surveyor",
+            "scenario": "The user received a call about tourism experiences in Sydney and surrounding regions. The caller asked only about places visited and satisfaction, with no requests for financial or personal data.",
+            "signs": "The call was voluntary and limited to travel experiences only."
+        },
+        {
+            "call_type": "Community emergency preparedness survey",
+            "role": "Local Council Officer",
+            "scenario": "The user received a call asking about preparedness for natural disasters, including questions about emergency kits and evacuation plans. No personal or financial information was requested.",
+            "signs": "The call focused solely on community preparedness and participation was voluntary."
+        },
+        {
+            "call_type": "Australian Electoral Commission seeking an anonymous survey regarding the recent federal election",
+            "role": "Surveyer",
+            "scenario": "The user received a call asking about the recent Federal Election held in May 2025. They are asked about which party they voted for, and if an election were to be held today, who they'd vote for. The survey is completely anonymous. No personal or financial information was requested.",
+            "signs": "The call focused solely on the election results and participation was voluntary."
+        }
+        
+    ]
+}
